@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Pace</title>
+<link id="fav" rel="icon" href="icon16.png">
+<style>
+  :root { color-scheme: light dark; --usage:#d97757; --time:#6b8afd; --ok:#2e7d32; --bad:#c62828; }
+  body { font: 15px/1.4 system-ui, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .meta { opacity: .6; font-size: 13px; margin-bottom: 24px; }
+  .card { border: 1px solid #8884; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 12px; }
+  .row { display: grid; grid-template-columns: 110px 1fr 52px; gap: 10px; align-items: center; margin: 6px 0; }
+  .bar { height: 14px; background: #8882; border-radius: 7px; overflow: hidden; }
+  .bar > div { height: 100%; border-radius: 7px; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .pace { margin-top: 10px; font-weight: 600; }
+  .pace.ok { color: var(--ok); } .pace.bad { color: var(--bad); }
+  .err { color: var(--bad); }
+  .hero { display: flex; gap: 28px; align-items: center; margin-bottom: 20px; }
+  .legend div { margin: 4px 0; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+  button { font: inherit; padding: 4px 12px; border-radius: 6px; border: 1px solid #8886; background: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Claude Pace</h1>
+<div class="meta"><span id="meta">Loading…</span> <button id="btn">Refresh</button></div>
+<div class="hero">
+  <canvas id="big" width="180" height="180"></canvas>
+  <div class="legend">
+    <div><b>Outer ring</b> – weekly limit</div>
+    <div><b>Inner ring</b> – 5-hour session</div>
+    <div><span class="sw" style="background:#2e9d3a"></span>Usage left, under pace</div>
+    <div><span class="sw" style="background:#d32f2f"></span>Usage left, over pace</div>
+    <div><span class="sw" style="background:#ffcc00"></span>Time left in window</div>
+  </div>
+</div>
+<div id="out"></div>
+<script src="usage.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

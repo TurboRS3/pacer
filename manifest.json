@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Pace",
+  "version": "1.1",
+  "description": "Claude plan usage left vs time left in the window.",
+  "permissions": ["alarms", "storage", "cookies"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Claude Pace" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
