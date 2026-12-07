@@ -12,6 +12,8 @@ A Chrome extension that shows how much of your Claude plan usage is left against
 The rings appear on the toolbar icon and the pinned tab's icon. Hover for the numbers. Click the toolbar icon to open the dashboard.
 
 ## Install
+> ⚠️ **Only install from this repo: https://github.com/TurboRS3/pacer.** This extension can read your claude.ai login cookies, so a modified copy from anywhere else could steal your session. If someone sends you a zip, download a fresh copy from here instead.
+
 1. Download this repo (Code → Download ZIP) and unzip it.
 2. Go to `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder.
